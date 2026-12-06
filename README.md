@@ -1,5 +1,7 @@
 # Weather App ☀️
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Weather App banner"/></p>
+
 > A small **React + Vite** app: search any city and see its current weather from the OpenWeatherMap API.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
