@@ -1,8 +1,28 @@
-# React + Vite
+# Weather App ☀️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A small **React + Vite** app: search any city and see its current weather from the OpenWeatherMap API.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
+![API](https://img.shields.io/badge/API-OpenWeatherMap-EB6E4B)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```mermaid
+flowchart LR
+    U["User types a city"] --> SB["SearchBox"]
+    SB -->|fetch| API["OpenWeatherMap<br/>/data/2.5/weather"]
+    API --> WA["WeatherApp state"]
+    WA --> IB["InfoBox card"]
+```
+
+## 🚀 Run
+
+```bash
+npm install
+npm run dev
+```
+
+Set your own free OpenWeatherMap key before running (see `src/SearchBox.jsx`); never commit real API keys.
+
+---
+
+<p align="center">Built by <a href="https://github.com/Nayeemshaik29"><b>Shaik Nayeem Basha</b></a> · <a href="https://nayeem-shaik.vercel.app">Portfolio</a></p>
